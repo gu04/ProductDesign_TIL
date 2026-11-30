@@ -1,4 +1,4 @@
-<img width="494" height="178" alt="image" src="https://github.com/user-attachments/assets/bd5cfcc4-6248-4b7d-be3f-544b26f41dd4" /># Week 6
+# Week 6
 
 # 11/30/2026
 
