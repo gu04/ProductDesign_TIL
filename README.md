@@ -1,7 +1,9 @@
 # Product Design TIL
 ## TIL: Today I Learned
 A self-paced daily log of what I learn about UX/UI Research and Product Design, exploring the intersection of computer science and design.
+
 Having completed my BSc in Computer Science and my undergraduate thesis on Human-Computer Interaction at UCL, I'd like to move beyond my previous work, which was heavily focused on research (user studies, prototyping, quantitative/qualitative analysis, and data coding).
+
 This repo is where I build the practical side: visual design, interaction patterns, design systems, and tools like Figma.
 
 *Notes are a mix of EN/KR (한/영)*
