@@ -1,0 +1,214 @@
+<img width="494" height="178" alt="image" src="https://github.com/user-attachments/assets/bd5cfcc4-6248-4b7d-be3f-544b26f41dd4" /># Week 6
+
+# 11/30/2026
+
+## 1. UX 리서치의 역할
+: 큰 투자/공식 출시 전 실사용자들에게 정말 필요한 서비스일지 판단하기 위해
+- 시장에 필요한 제품을 만드려면 사람들이 원하는 게 무엇인지부터 제대로 파악하는 게 중요!
+
+### Failed Case Study 1: Quibi (2020)
+서비스: 이동 중 폰으로 보는 10분 이하 프리미엄 영상 구독
+투자: 출시 전 17.5억 달러 (약 2조 원)
+결과: 출시 6개월 만에 서비스 종료
+실패 회고: 아이디어가 충분히 강하지 않음 & 타이밍 (코로나)
+- 가설: 사람들은 이동 중 짧은 틈에 폰으로 영상을 볼 것 // 짧고 질 좋은 영상이면 돈을 내고 볼 것 (Portrait / Landscape 포맷으로 둘 다 영상 잘리지 않게끔 자연스럽게 촬영)
+- 실제 반응: 팬데믹 영향으로 집에서 TV 컨텐츠 소비가 더 많았음 // 이미 짧은 영상은 유튜브/틱톡에 무료로도 넘쳐남
+
+### Failed Case Study 2: 카카오톡 친구 탭 개편 (2025)
+서비스: 친구 탭을 인스타처럼 사진/영상 피드로 바꿈
+규모: 월간 이용자 약 5,000만 명이 쓰는 메신저
+결과: 발표 6일 만에 복원 결정 -> 목록형으로 복원, 이후 친구/소식으로 기능 분리 후 재 배포
+실패 회고: 메신저 앱의 역할을 넘어 타 소셜미디어 같은 소식 피드를 굳이 쓸 이유가 없었음 (오히려 backfire)
+
+### Successful Case Study 1: 당근마켓
+
+### Successful Case Study 2: 에어비앤비
+
+### Successful Case Study 3: 당근페이
+1. **데이터**: 택배 예약 중 '받을 편의점 지정' 단계에서 이탈률 높음
+2. **원인 찾기**: 사람들은 편의점을 '역 앞', '집 근처'처럼 위치로 기억함
+3. **문제**: 앱은 정확한 지점명을 입력해야 다음으로 넘어갈 수 있었음
+4. **개선**: 지점명을 몰라도 지도에서 편의점을 고르게 바꿈
+5. **결과**: 이탈률이 유의미하게 줄고, 입력 시간도 크게 단축
+
+### Successful Case Study 4: 배민
+1. 창구: 배민커넥트 앱에 라이더들끼리의 소통 창구 (보이스라운지) 개설
+2. 공개: 의견마다 `접수 > 검토 > 개선 > 공유` 과정 공개
+3. 불편: "영수증 번호가 작아 확인이 어렵고 오픽업이 걱정됨" (설문)
+4. 개선: QR을 찍으면 주문번호 확인과 픽업이 한 번에 적용
+5. 이어서: 휴식공간/혜택 같은 사용자의 다른 의견도 계속 반영
+> **TIP:** 배민은 흔히 생각하는 배달을 시켜먹는 '소비자'의 VOC만 신경쓰지 않고 라이더들의 의견도 적극적으로 모으고 있음.
+
+### VOC (Voice of Customer)
+
+## UX 리서치
+: 사용자의 행동/필요/동기를 관찰하고 분석해 제품 결정의 **근거**를 만드는 일.
+1. 질문 정하기: 무엇을 알아야 할까
+2. 데이터 모으기: 인터뷰/관찰/로그
+3. 분석하기: 반복되는 패턴 찾기
+4. 결정 근거: 무엇을 만들지 정함
+
+### 가정 vs. 근거
+- 가정: 팀 내 '생각'
+- 근거: 인터뷰 기록/원문 인용 등 실제 관련 사례나 통계 등
+> **주의:** 디자인/제품 결정은 가정에서만 발전시키지 않고 제대로 된 근거를 토대로 기획하기
+
+### 실무 흐름
+1. 리서치 & 문제정의
+   : 무엇이 문제인가? -> 왜 중요한가? -> 해결하면 무엇을 얻나?
+2. 가설 & 검증
+   : 어떻게 해결할까? -> 잘 작동하나?
+> **TIP:** 좋은 해결책은 좋은 질문에서! 유용한 질문을 생각해내는게 가장 중요해짐
+> **TIP:** 내 아이디어와 사랑에 빠지지 않고, 실제로 근거를 모은 후 기획 확장하기
+
+## PD와 리서치
+
+### 탐색 리서치 (Generative) vs. 평가 리서치 (Evaluative)
+: 만들기 전에 문제를 찾고(탐색), 만든 뒤에는 잘 해결됐는지 확인하기(평가)
+- 탐색 리서치 (Generative Research)
+  : (제품 만들기 전) 무엇을 만들어야 할까? (e.g., 데스크 리서치, 심층 인터뷰, 관찰)
+- 평가 리서치 (Evaluative Research)
+  : (제품 만든 후) 잘 만들었을까? (e.g., 사용성 테스트, A/B 테스트, 설문)
+
+### PD가 하는 리서치
+: 리서처가 있든 없든 PD는 리서치에 참여함. 결정의 PM/개발자와 함께 진행.
+- 리서처가 있는 팀: 리서치 질문 함께 정하기 / 인터뷰 참관 / 결과를 화면에 반영
+- 리서처가 없는 팀: 작게, 자주 직접 iteration 해 보기 (Plan -> Interview -> Evaluation(분석))
+- 공통: 리서치 결과로 PM/개발자와 결정 근거 나누기
+
+## 2. (좋은) 리서치 질문 만들기
+## 문제정의 사고
+### PD의 역할
+: 회사의 비전에 맞춰 제품을 사용자에게 전달할 방식을 기획. (왜냐면 사용자가 만족해야 돈이 회사로 돌아오기 때문.)
+<img width="633" height="253" alt="Screenshot 2026-11-30 at 10 57 02" src="https://github.com/user-attachments/assets/f7696791-aad9-4969-9f51-f43f349844c2" />
+
+### Design Thinking (더블 다이아몬드)
+: 앞은 사용자 문제 정의, 뒤는 프로토타입 검증/대안으로 해결
+<img width="654" height="339" alt="image" src="https://github.com/user-attachments/assets/264a5c95-d417-4980-be8f-4de7cf3fea75" />
+- **Discover(발견)**: 넓게 보며 문제 찾기
+  `데스크 리서치` | `인터뷰` | `경쟁사 UT` | `설문`
+- **Define(정의)**: 진짜 문제를 좁히기
+  `초기 인사이트` | `어피니티 다이어그램` | `페르소나`
+- **Develop(개발)**: 해결안을 넓게 내기
+  `아이디어 발산` | `IA / 와이어프레임` | `프로토타입`
+- **Deliver(전달)**: 검증하고 고르기
+  `A/B 테스트` | `사용성 테스트` | `히트맵` | `로그`
+
+## 잘못된 상황 예시
+### 문제 상황
+<img width="627" height="349" alt="image" src="https://github.com/user-attachments/assets/0b3ae58a-5280-4c69-9a48-ba2480ed5ca4" />
+### 솔루션 먼저 세우기
+<img width="627" height="174" alt="Screenshot 2026-11-30 at 11 11 56" src="https://github.com/user-attachments/assets/6cff319a-9399-4efa-b0be-3aa33c0b1175" />
+> **주의:** 3가지 솔루션 모두 근본 원인이 '구매자가 왜 안 나왔는지'를 놓치고 있음. (원인을 가정하기만 함)
+
+## 근본 원인과 가설
+### 단서 모으기
+- 실제 기사, 리뷰, 커뮤니티 게시물 등 공식 자료에서 사용자 경험과 니즈 관련 단서를 찾기
+- 표면 문제(**5 Why?'s**)
+  예)
+  <img width="627" height="260" alt="Screenshot 2026-11-30 at 11 17 44" src="https://github.com/user-attachments/assets/f7dd8d27-2626-4142-b39d-bb93051acaa9" />
+  > **주의:** 이 또한 가설이긴 함.
+- 원인 후보
+  : 같은 표면 문제에서 원인 후보가 여러 개 나옴. 어느 쪽이 맞는지 확인하려면 리서치해야됨
+  예)
+  <img width="623" height="174" alt="Screenshot 2026-11-30 at 11 18 59" src="https://github.com/user-attachments/assets/c1446bac-2c07-4dad-b4db-9b1f2c68b7a6" />
+- 근본 원인(Root Cause)
+  : 고치면 표면 문제가 실제로 줄어드는 근본적인 원인. Why를 이어 묻는 이유.
+  예)
+  <img width="625" height="179" alt="Screenshot 2026-11-30 at 11 20 58" src="https://github.com/user-attachments/assets/95510694-e1ad-4c9a-90ed-e86391316f81" />
+
+### Iteration (root cause 찾기)
+<img width="1353" height="643" alt="image" src="https://github.com/user-attachments/assets/63acaad8-e70d-4e0d-b6df-320eddff92da" />
+
+### User Behaviour Tree (root cause 찾기)
+<img width="997" height="663" alt="image" src="https://github.com/user-attachments/assets/9c9435fd-e2e7-4e07-acc6-00728eb2febe" />
+
+### 가정 vs. 가설
+- 가정: 확인 전 막연한 생각 (제품의 문제에 대한 추측)
+  e.g., 요즘 사람들은 약속을 잘 안 지킨다
+- 가설: 확인할 수 있는 추측 (제품의 문제에 대해 확인해볼 수 있는 추측)
+  e.g., 약속 당일 못 가게 된 구매자는 취소를 말하기 불편해서 연락 없이 안 나온다
+> **TIP:** 둘 다 근거가 있어야 됨!
+
+### 문제 가설 작성
+: [누가/언제] + [왜(원인)] 때문에 + [어떻게 행동한다]
+<img width="621" height="177" alt="Screenshot 2026-11-30 at 11 28 57" src="https://github.com/user-attachments/assets/b01a805c-583f-4903-a17d-7c7b16c63f57" />
+
+> **정리:** 표현 문제 -> Why -> 근본 원인 후보(=가설) -> 리서치 질문 -> 인터뷰 질문
+> **TIP:** 가설이 막상 근거를 찾았을 때 틀려도 괜찮음!
+
+## 리서치 질문으로 바꾸기
+: 리서치는 **가정**을 **근거**로 바꾸는 일
+### 나쁜 목적 vs. 좋은 목적 (Phrasing)
+: 리서치 목적에는 "무엇을 알아내서, 무엇을 결정할지"가 보여야됨
+<img width="621" height="191" alt="Screenshot 2026-11-30 at 11 32 08" src="https://github.com/user-attachments/assets/231496d6-d3fe-4157-a6e3-e7edb61faaf2" />
+
+### 가설 vs. 리서치 질문
+: 회사가 알고 싶은 것 -> 우리가 알아내야 할 것 -> 사용자에게 문는 말 그대로
+- 가설: 답의 후보 (맞다/틀리다)
+  e.g., _구매자는 취소를 말하기 불편해서 연락 없이 안 나온다._
+- 리서치 질문: 가설을 확인하려고 알아낼 질문
+  e.g., _못 가게 된 구매자는 어떤 순간에 연락을 포기할까?_
+- 인터뷰 질문: 사용자에게 근거/가설 검증을 위해 실제로 묻는 말
+  e.g., _최근에 약속을 못 지킨 날 이야기를 들려주세요._
+
+### 리서치 질문 vs. 인터뷰 질문
+<img width="621" height="198" alt="Screenshot 2026-11-30 at 11 36 38" src="https://github.com/user-attachments/assets/489bc050-4ba5-4f27-a852-5492da7f0eae" />
+
+### 정량(Quantitative) vs. 정성(Qualitative)
+<img width="621" height="199" alt="image" src="https://github.com/user-attachments/assets/8f3c2515-4577-40a9-b7a0-1e7f7e01c2f6" />
+
+### 좋은 질문 4가지
+1. 대상과 상황 (누가, 언제)
+2. 열린 질문 (왜, 어떻게로 시작)
+3. 결정과 연결 (답을 알게 되면 무엇을 바꿀 수 있는지)
+4. 답할 수 있는 범위 (이번 리서치로 확인 가능한 정도까지만)
+<img width="621" height="190" alt="Screenshot 2026-11-30 at 11 41 04" src="https://github.com/user-attachments/assets/9a88a94a-9d9a-4e44-8fe0-e9aefe1a5a29" />
+
+### 리서치 질문 예시
+(원인 후보마다 확인할 질문 하나씩)
+<img width="621" height="201" alt="image" src="https://github.com/user-attachments/assets/23bff80e-7e4b-4eb2-880f-25dc49f31add" />
+
+## 3. AI 시대의 UX 리서치
+## 단계별 AI
+<img width="494" height="178" alt="image" src="https://github.com/user-attachments/assets/7a89364e-6651-4f98-9ee7-9990fe012d73" />
+
+> **주의:** AI가 모아주는 건 '단서', 사람이 확인해야하는 것은 '증거'
+
+## AI가 못 하는 것
+### 합성 사용자 (Synthetic Users)
+: AI가 사용자인 척 답하는 것. 실제 사용자를 조사한 결과는 아님.
+<img width="635" height="148" alt="Screenshot 2026-11-30 at 15 55 57" src="https://github.com/user-attachments/assets/0399692b-d357-4dc9-9714-9f334152e589" />
+
+### 가장 흔한 평균 답 반복
+<img width="635" height="174" alt="image" src="https://github.com/user-attachments/assets/48d39ebf-0272-43a7-94fa-7711e615e2bb" />
+
+### AI 인터뷰어 (AI-moderated interview)
+: AI가 실제 사람을 인터뷰하는 방식. 많이, 빨리는 되지만 깊게 파고들기(심층인터뷰)는 아직 어려움.
+<img width="613" height="150" alt="Screenshot 2026-11-30 at 15 57 55" src="https://github.com/user-attachments/assets/cf523c89-a2d7-4fdd-b384-5efb7846666e" />
+
+>**TLDR:** AI는 초안, 사람은 확인&결정
+
+### AI가 자주 틀리는 곳 (교차 검증 필수!)
+- 출처 없는 숫자
+- 없는 자료/기능
+- 과한 일반화
+- 맥락 무시
+- 사용자 차이 무시
+
+예시)
+<img width="600" height="190" alt="Screenshot 2026-11-30 at 15 59 42" src="https://github.com/user-attachments/assets/f6e68fcb-e6f4-435d-b3ed-6ccdad5a4187" />
+
+## 원칙과 1 pager
+### 3가지 원칙
+<img width="600" height="155" alt="Screenshot 2026-11-30 at 16 00 13" src="https://github.com/user-attachments/assets/20954696-ad0d-4b12-8578-8a38d2dad153" />
+
+### 교차 검증 프롬프트 3가지
+<img width="600" height="192" alt="image" src="https://github.com/user-attachments/assets/1dce79f0-f78a-4d42-9cc7-4588473f878b" />
+
+## 1 pager
+: 팀이 같은 문제를 보고 있는지 맞추는 짧은 문서 (아래 7가지 질문의 답을 다룸)
+<img width="600" height="229" alt="image" src="https://github.com/user-attachments/assets/3b7b55f3-5624-4ade-a633-181d6798ffed" />
+
+### 1 pager 세부 구성
+<img width="606" height="229" alt="Screenshot 2026-11-30 at 16 02 30" src="https://github.com/user-attachments/assets/2a331070-0835-437a-903b-cadd30cc73bf" />
