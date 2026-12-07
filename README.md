@@ -15,6 +15,7 @@ This repo is where I build the practical side: visual design, interaction patter
 - [Week 4](./week4.md) | 11/16 ~ 11/20
 - [Week 5](./week5.md) | 11/23 ~ 11/27
 - [Week 6](./week6.md) | 11/30 ~ 12/4
+- [Week 7](./week7.md) | 12/7 ~ 12/11
 
 ---
 
