@@ -1,4 +1,174 @@
-# Week 6
+# 12/4/2026
+
+## 1. 데스크 리서치 하는 법
+## 데스크리서치
+## 프로세스 살펴보기 - 더블 다이아몬드
+<img width="497" height="281" alt="Screenshot 2026-12-04 at 10 19 22" src="https://github.com/user-attachments/assets/ad4c8154-f09c-4224-8c61-65ca57500e1e" />
+
+## 더블 다이아몬드 -> 문제 정의: 데스크리서치
+: 더블 다이아몬드 중 Discover (발견) 부분에서 진행하는 문제정의 방법이 데스크 리서치
+
+### 프로세스
+<img width="444" height="234" alt="image" src="https://github.com/user-attachments/assets/8bbfdfe6-0543-46b3-8edb-559763186afd" />
+
+### 데스크리서치에서 질문할 4가지
+1. 어떤 사업이 중심인가 (어떤 사업에 힘을 싣나)
+2. 어느 산업에 속하나 (e.g., 중고거개/지역 커뮤니티/커머스)
+3. 시장 흐름은 어떤가 (속한 시장이 커지고 있는지)
+4. 주력 타겟은 누구인가 (누구를 위한 제품/서비스/기능인가)
+
+### 접근 방향
+- 시장 관점: 산업 분석
+  (시장 포지션/경쟁사/차별점 등 회사가 그리는 방향을 확인)
+- 고객 관점: 서비스 분석
+  (타겟 서비스와 경쟁 서비스를 써 보며 기능과 경험 요소를 확인)
+
+### 기능분석표/포지셔닝맵 예시
+<img width="482" height="234" alt="Screenshot 2026-12-04 at 10 27 13" src="https://github.com/user-attachments/assets/b9fc5818-83f8-44ed-a1b7-f6c72261585e" />
+
+## AI 활용하기
+
+### 키워드 조합
+<img width="634" height="187" alt="image" src="https://github.com/user-attachments/assets/ff056244-02f1-4f33-b08f-32c821e7e3e8" />
+
+### 프롬프트 예시 (Claude)
+<img width="606" height="165" alt="image" src="https://github.com/user-attachments/assets/aca51846-3a00-4920-b31c-7ab00eef438d" />
+
+시장현황
+<img width="588" height="143" alt="image" src="https://github.com/user-attachments/assets/1a9bdb07-9aab-468b-9f58-3d171ee3803a" />
+
+### 반복 키워드 캐치
+<img width="581" height="288" alt="image" src="https://github.com/user-attachments/assets/2b553674-08c8-41b3-b917-0263f4c11f77" />
+
+### 아카이빙 (관련 키워드/내용/링크 정리)
+<img width="642" height="157" alt="image" src="https://github.com/user-attachments/assets/6132e499-2257-4598-96dc-ac9d78a31a75" />
+
+> **TIP:** 데스크 리서치로 답 못한 질문이 다음 리서치 재료가 됨
+> <img width="642" height="261" alt="Screenshot 2026-12-04 at 10 47 58" src="https://github.com/user-attachments/assets/4ca30ea3-0a95-4882-b8e4-78bafb3a3e41" />
+
+## 사용자 관점 서비스 분석
+### Step 1: 서비스 경험하기
+: 직접 알아보고자 하는 서비스를 경험해 보는 것이 중요!
+<img width="642" height="89" alt="image" src="https://github.com/user-attachments/assets/39d6afb7-3517-4a7d-9172-9b5a73401d79" />
+
+### Step 2: 경험한대로 시나리오 설정해보기
+예) 당근마켓
+1. 처음 판매 (안 입는 패딩을 처음으로 팔아 본다)
+2. 바로구매로 사기 (퇴근 전에 아이 옷을 바로구매로 산다)
+3. 나눔 (이사 전에 동네 사람에게 화분을 나눔한다)
+
+### Step 3: 사용자 경험 분석 요소
+- 서비스 구조
+- 플로우 경험
+- UI/톤앤매너
+- 차별화 포인트
+
+<img width="640" height="242" alt="image" src="https://github.com/user-attachments/assets/083ec144-65af-418b-9434-78180ac15e75" />
+
+### Step 4: 자사 vs. 타사 (분석한 대로 비교하기)
+: 결과는 비교표로 정리
+<img width="640" height="242" alt="Screenshot 2026-12-04 at 11 02 53" src="https://github.com/user-attachments/assets/c739fd6c-cbab-4557-bff3-459137bb893b" />
+
+### Step 5: 분석 후 평가
+평가 기준
+<img width="640" height="224" alt="image" src="https://github.com/user-attachments/assets/e3ff6bab-ff77-43db-9466-b69705d44477" />
+
+점수 매기기
+(강점/취약점 한눈에 알아보기 쉬움!)
+<img width="640" height="98" alt="image" src="https://github.com/user-attachments/assets/309d48c4-1012-412f-a4cc-61ce522cf4f0" />
+
+> **주의:** 점수 자체보다도 그 점수를 준 이유가 더 중요함
+
+## 인사이트 시각화 (경쟁사 서비스/제품도 같은 선상에서 시각화)
+: 트렌드, 각 자사/경쟁사 주력 부분 파악 등
+### 포지셔닝 맵
+: X/Y축은 방향을 논의할 수 있는 기준으로 정하기
+예)
+<img width="635" height="300" alt="Screenshot 2026-12-04 at 11 09 44" src="https://github.com/user-attachments/assets/5d0b5cb8-3f28-4710-b4e6-a06eed04bbef" />
+
+### 레이더 차트
+: Step 5 (분석 후 평가) 단계에서 매긴 점수를 그대로 옮기기
+<img width="625" height="259" alt="Screenshot 2026-12-04 at 11 10 47" src="https://github.com/user-attachments/assets/20465507-f87d-47a7-8c39-c24e743f1da3" />
+
+### 타임라인
+: 과거부터 지금까지의 흐름
+(해외/국내 비교군과 함께 -- 꼭 따라갈 기준은 아님)
+
+### 로드맵
+: 지금/다음/나중 단계
+
+## 2. 인터뷰 종류와 질문지 만들기 (필드 리서치)
+## 인터뷰
+(아직 더블 다이아몬드에서 문제 정의 단계를 봄)
+### 인터뷰 목적
+: 인터뷰는 데이터로 얻기 힘든 '왜'를 들음 (데스크 리서치만으로는 채우지 못한 빈칸을 사람에게 직접 들음)
+- 이유와 맥락 (왜 그랬나)
+- 말투/표정/행동 (같은 좋아요도 말투와 표정에 따라 뜻이 다를 수 있음)
+- 예상 못 한 이야기 (질문지에 없던 이야기에서 새 문제가 보임)
+
+### 인터뷰 종류
+- 심층 인터뷰 (In-depth Interview): 진행자(1명) + 참여자(1명)
+  : 심리/동기를 알고 싶을 때, 남 앞에서 말하기 어려운 주제
+  + 답에 따라 꼬리 질문, 비언어 단서 파악
+  – 1명 당 1시간 안팎이라 시간/비용이 큼
+- 그룹 인터뷰 (Focus Group Interview): 진행자(1명) + 참여자(여러명)
+  : 새 서비스에 대한 반응, 몰랐던 관점 찾기
+  + 같은 시간에 많은 의견, 즉흥적인 반응
+  - 목소리 큰 사람에게 휩쓸리기 쉽고 진행이 어려움
+
+### 인터뷰 단계
+1. 목적 정하기: 무엇을 얻고 왜 하는지
+2. 대상 고르기: 누구를 몇 명 만날지
+3. 질문지 준비: 흐름/순서/중요 질문
+4. 진행: 녹음 동의, 질의응답, 기록
+5. 정리/분석: 바로 공유, 답변 정리
+
+### 인터뷰 방식/종류별 차이
+<img width="699" height="207" alt="Screenshot 2026-12-04 at 14 55 31" src="https://github.com/user-attachments/assets/bc245b08-60fe-4f31-b6a4-4c15d534ac04" />
+
+## 참여자 리크루팅
+: 먼저 무엇을(What) 왜(Why) 얻고 싶은지 정하기
+- 기존 서비스를 고칠 때
+  : 지금 서비스의 장단점 / 실제로 어떻게 쓰고 있는지 / 새 사용자를 데려올 방향
+- 새 서비스를 기획할 때
+  : 이 분야에 수요가 있는지 / 지금은 어떻게 해결하고 있는지 / 다른 서비스와 다를 점
+
+> **TIP:** 인구통계로 좁히고, 이용 행동으로 나누기
+> <img width="699" height="207" alt="Screenshot 2026-12-04 at 15 03 50" src="https://github.com/user-attachments/assets/fd62409e-4276-4242-908e-621dc9bc198b" />
+
+### 이용 정도의 차이 (해당 서비스를 얼마나 써봤는지)
+: 관심만 있는 사람과 잘 쓰는 사람은 막히는 곳이 다름
+<img width="598" height="251" alt="image" src="https://github.com/user-attachments/assets/ddfec19d-cace-4b5f-9f55-c348521e3649" />
+
+### 스크리너 (짧은 설문) 기준에 맞게 초대
+: 인터뷰 전 원하는 층의 사람이 맞는지 (인구통계로 추린 그룹/세그먼트에 해당하는 사람이 맞는지)
+<img width="704" height="205" alt="image" src="https://github.com/user-attachments/assets/0a97756a-9011-4fd7-a9b1-0760f26c815b" />
+
+## 질문지 쓰기 (절차)
+<img width="691" height="271" alt="image" src="https://github.com/user-attachments/assets/1963c517-c3f6-4bda-85fe-fb866eafbded" />
+
+### 순서 원칙 (1시간 안팎 기준)
+1. 가벼운 주제 -> 무거운 주제 (자기소개 -> 불편했던 경험)
+2. 큰 질문 -> 세부 질문 (어떻게 쓰는지 -> 어떤 화면에서 멈췄는지)
+3. 과정은 시간 순서로 (찾기 -> 결제 -> 배송 -> 받기)
+
+### 비유/중요 질문
+: 답하기 쉽게 만들고, 꼭 물을 질문을 표시
+1. 비유 질문: 비유로 물으면 고민 시간이 줄고 재밌는 답이 나옴
+2. 중요 질문 표시: 시간이 모자라도 꼭 물을 질문 3개에 별 표시
+3. 서로 물어보며 검수: 눈으로 읽지 말고 팀원끼리 직접 물어보기 (답이 안나오면 질문을 쪼개기)
+
+### 질문 고치기
+: 예/아니오나 정해 둔 답 대신 장면을 말하게끔
+- 단답 X
+- 의견만 X
+- 유도 X
+
+<img width="493" height="117" alt="image" src="https://github.com/user-attachments/assets/2a8470ce-dac4-494e-81e0-ab185c5ee986" />
+
+### 꼬리 질문
+: 짧은 답에는 **꼬리 질문(Probing)** 으로 따라가기
+<img width="493" height="171" alt="Screenshot 2026-12-04 at 15 26 23" src="https://github.com/user-attachments/assets/49c1fb82-e44e-40aa-8ac1-3e5dc81b395b" />
 
 # 12/3/2026
 
