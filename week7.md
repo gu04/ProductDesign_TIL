@@ -1,3 +1,66 @@
+# Week 7
+
+# 12/8/2026
+## 1. 코딩과 어피니티
+## 정성 데이터 코딩
+: 필드 리서치에서 발췌한 글을 문장단위로 자르고, 문장마다 짧은 코드(이름표)를 붙이는 일
+
+예:
+
+<img width="485" height="168" alt="image" src="https://github.com/user-attachments/assets/5e20abfd-7d4d-4ff5-8ba4-439568d86967" />
+
+> **주의:** 코드를 붙이는 이유: 그냥 읽으면 인상적인 기억만 떠오르고, 여러 번 지속적으로 나온 키워드는 놓칠 수 있음 (따라서 꼭 (line-by-line) 코드를 붙이며 읽어야 함!)
+
+## 어피니티 다이어그램(Affinity Diagram)
+: 코드를 적은 포스트잇을 벽에 붙이고, 비슷한 것끼리 모아 주제로 묶는 방법
+
+예:
+
+<img width="485" height="168" alt="image" src="https://github.com/user-attachments/assets/7960f888-88b7-4569-b349-285e31574bb1" />
+
+### 주의할 점
+<img width="489" height="210" alt="image" src="https://github.com/user-attachments/assets/62480fb9-2589-44b8-b4c4-02729c94c9e4" />
+
+## 리서치 분류 기법
+## 1. 정성 데이터 코딩 vs. 어피니티 다이어그램
+### 원문 -> 코드 -> 주제
+<img width="707" height="328" alt="image" src="https://github.com/user-attachments/assets/11e390b8-0c68-4d02-bcf4-a1414f5eeb5f" />
+
+### 정성 데이터 코딩 (원문 -> 코드)
+: 원문에서 종류별로 색을 나누고 나눈 원문 당 태그를 붙이는 것
+<img width="677" height="278" alt="Screenshot 2026-12-08 at 14 31 58" src="https://github.com/user-attachments/assets/25155aed-6981-4fb6-8da3-a2b1fcb251c6" />
+
+### 어피니티 다이어그램 (코드 -> 주제)
+: 관련 코드끼리 묶어 중요한 주제 파악
+
+## 2. 좋은 코드 vs. 아쉬운 코드
+: 좋은 코드는 구체적, 들은 말에 가까움, 해결책이 섞이지 않음
+- 구체적이게
+- 내 생각을 비춘 해결책 제시 X
+- 행동이 보이게
+- 분류 내용을 원문에서 가져오기
+<img width="707" height="328" alt="image" src="https://github.com/user-attachments/assets/4e91edef-756e-4963-b106-2c95abdb65c7" />
+
+### 코드별 관계
+: 한 주제 안의 코드를 상황 -> 감정 -> 행동 순서로 두면, 왜 그렇게 했는지 보임
+
+예:
+<img width="673" height="233" alt="Screenshot 2026-12-08 at 14 37 37" src="https://github.com/user-attachments/assets/98487f7f-12ea-4c6f-af5d-0b5d210e792a" />
+
+> **주의:** 코드를 주제로 묶을 때 자주 하는 실수 2가지:
+> 사람 수 별로 나누는게 아닌, 주제별로 나누고 한 사람이 얘기한 문장 당 여러 주제/포스트잇으로 나눌 수 있음
+> AI 결과는 원문과 대조 필요
+> <img width="674" height="305" alt="image" src="https://github.com/user-attachments/assets/0524c3f7-4959-408b-b69f-6fe1916041c7" />
+
+## 페인포인트
+: 사용자가 하려던 일을 막는 **불편 지점**
+주제마다 3가지 기준으로 1~3점을 줌
+- 빈도 (몇 명이 겪었는지 / 문제가 영향을 주는 수)
+- 영향 (얼마나 아픈가? / 크기)
+- 개선 가능성 (우리가 손댈 수 있나? 손대면 나아질 공간이 있는지)
+
+<img width="673" height="229" alt="Screenshot 2026-12-08 at 14 40 38" src="https://github.com/user-attachments/assets/72ec1e29-fc0f-4e18-b422-e335b15002c6" />
+
 # 12/7/2026
 ## 1. 인터뷰 (필드리서치(참여자의 목소리로 보는))
 ## 인터뷰
