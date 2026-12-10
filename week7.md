@@ -1,5 +1,194 @@
 # Week 7
 
+# 12/10/2026
+## 1. 태스크/유저 플로우
+더블 다이아몬드에서
+- Define(정의) 단계: 사용자 니즈/페인포인트 찾기
+- Develop(개발) 단계 > Ideate(발상): 아이디어 발산
+> **TIP:** 플로우는 1) 문제를 찾을 때 & 2) 개선 아이디어를 설계할 때 사용함.
+
+## 태스크 플로우
+: **1가지 일을 끝내기**까지 사용자가 하는 행동을 순서대로 그리는 것
+<img width="495" height="236" alt="image" src="https://github.com/user-attachments/assets/a709b516-a389-46d9-9c6e-0958aa141e26" />
+
+### 저니맵 -> 플로우
+: 감정이 **가장 낮은 단계**를 편쳐 플로우로 만들기
+<img width="495" height="247" alt="Screenshot 2026-12-10 at 10 18 53" src="https://github.com/user-attachments/assets/e1fc1452-3eba-40fd-b812-2c60bfe4052e" />
+
+### 태스크 플로우 사용 시기
+: 1가지 일이 매끄럽게 끝나는지 보고 싶을 때 태스크 플로우를 그림
+1. 필요 없는 단계 찾기: 이 단계를 꼭 거쳐야 할지
+2. 순서 확인하기: 행동이 자연스럽게 이어지는지
+3. 필요한 화면/기능 뽑기: 단계마다 어떤 화면이 필요할지
+4. 사용자 부담 줄이기: 생각하고 기억할 게 지나치게 많진 않을지
+
+### 해피패스
+: 사용자가 **아무 문제 없이** 목표까지 가는 **가장 짧은,이상적인 길**
+
+> 예:
+> 
+> <img width="495" height="158" alt="image" src="https://github.com/user-attachments/assets/4c159ebf-7590-4985-b5c5-d460d03f00a0" />
+
+### 태스크 플로우 vs. 해피패스
+- 태스크 플로우: 하나의 과업을 끝내기 위해 거치는 
+- 해피패스: 어떤 플로우(태스크 플로우/유저 플로우)의 방법이든 사용자가 아무 문제 없이 과업을 끝낼 수 있는 가장 짧은 경로
+
+### 태스크 플로우 Use Case
+- 이탈 지점 찾기
+: 태스크 플로우 위에 리서치 내용을 더하면 **이탈 지점**이 보임
+
+> 예:
+> 
+> <img width="495" height="158" alt="image" src="https://github.com/user-attachments/assets/96774a12-a688-4adc-9ceb-52f3f740ad9c" />
+
+## 유저 플로우
+: 사용자가 목표까지 가며 하는 **행동과 선택**을 순서대로 그린 것
+
+> 예:
+> 
+> <img width="495" height="259" alt="image" src="https://github.com/user-attachments/assets/9b3f1014-5631-4d51-bc3e-4b31293f5381" />
+
+> **TIP:** 유저 플로우는 태스크 플로우와는 달리 선택에서 **분기점**이 생김
+
+### 유저 플로우 차트 도형 룰
+<img width="495" height="168" alt="Screenshot 2026-12-10 at 10 27 38" src="https://github.com/user-attachments/assets/cfa864cd-a7af-47c3-8187-77c9a083453f" />
+
+> 예:
+> 
+> <img width="495" height="244" alt="Screenshot 2026-12-10 at 10 31 16" src="https://github.com/user-attachments/assets/4a173f65-df63-4675-8e61-c5c03a859814" />
+
+### 유저 플로우 Use Case
+- 빠진 화면 찾기 (**에러/Edge Case/예외 상황**(인증,실패,응답없음,비어있는 결과(Empty State)를 미리 발견)
+- 팀이 같은 그림을 보게끔하기 (PM/개발자와 "이 다음엔 뭐가 나올까?"를 그림으로 맞추기)
+- **유저 플로우는 기능과 움직임**이 보여 유저 선택을 보기 쉽게 나타냄 (반면 **IA는 메뉴이름들(구조)만** 보여줘서 IA만으로 선택과정 자체는 알기 어려움)
+
+### 순서
+<img width="583" height="152" alt="image" src="https://github.com/user-attachments/assets/b63cafd0-8ce8-45fb-a15f-5820a6238465" />
+
+-> 리서치가 끝난 후, 화면을 그리기 전에 유저 플로우 그리기!
+
+> **주의:** PM/개발자들과 일하면서 유저 플로우는 계속해서 수정하기
+
+## 와이어 플로우
+: 프로토타입 화면 와이어프레임끼리 흐르는 플로우를 연결해서 그린 것
+
+<img width="1172" height="827" alt="Screenshot 2026-12-10 at 10 43 37" src="https://github.com/user-attachments/assets/a2bbd429-5bb6-4098-956f-2551b178d5e9" />
+
+> **TIP:** 태스크 플로우는 **큰 흐름** / 보통 와이어 플로우 & 유저 플로우는 실무에서 자주 봄
+
+## 플로우 별 비교
+### 태스크 플로우 vs. 유저 플로우
+- 태스크: 대표 경로 하나
+- 유저: 갈림길과 예외 길 하나하나 다 확인
+
+<img width="579" height="196" alt="image" src="https://github.com/user-attachments/assets/303e387a-a282-461c-b0b7-6f69e58416a1" />
+
+> 예:
+> 
+> <img width="579" height="286" alt="Screenshot 2026-12-10 at 10 46 38" src="https://github.com/user-attachments/assets/e92062b3-0ccf-49c9-9ca8-29c27b01d815" />
+
+> **TIP:** 실무에서는 2가지를 섞어 쓸 때도 많음. 팀에서 쓰는 방향에 맞춰 플로우 설계하기!
+
+### 유저저니맵 vs. 유저 플로우 vs. 태스크 플로우
+: **보는 대상**이 다름. 아래 크기는 상대적으로 보여주기 위한 표현이지, 정확한 representation은 아님
+- 유저저니맵: 사용자 행동 + 생각 + 감정 {기회를 찾을 때}
+  - 사용자는 어느 순간에 가장 힘들어할까?
+- 유저 플로우: 서비스 전체 관련 이동 경로 + 조건 + 사용자 선택 {화면을 설계할 때}
+  - 빠진 화면/예외 길/갈림길은 없을까?
+- 태스크 플로우: 1가지 과업/미션을 끝내는 행동 순서 (보통 1줄만) {한 기능을 빠르게 맞출 때)
+  - 사용자가 원하는 일을 끝내는 가장 짧은 길은?
+<img width="579" height="244" alt="Screenshot 2026-12-10 at 10 48 42" src="https://github.com/user-attachments/assets/f1aa0eb4-c13d-47e1-bf79-88578ce23162" />
+
+<img width="650" height="279" alt="image" src="https://github.com/user-attachments/assets/62f6b585-83af-4750-9dbd-69a783a97909" />
+
+근거로 좁히는 문제정의
+더블 다이아몬드에서 Define(정의) 단계
+
+## 실습 (태스크 & 유저)
+### 태스크 플로우
+<img width="3968" height="1019" alt="image" src="https://github.com/user-attachments/assets/43f3a3b6-96ab-4ceb-8a2c-cc9a0e99a239" />
+
+### AS-IS 유저 플로우
+<img width="4310" height="1343" alt="image" src="https://github.com/user-attachments/assets/bc281f97-99b4-429a-8d3f-63b1d98c7813" />
+
+## 2. 근거로 좁히는 문제정의
+더블 다이아몬드에서 Define(정의) 단계
+
+## 진짜 문제 찾기
+: 사용자가 남긴 표면적인 문제 사이에 내재되어있는 근본적인 문제를 찾기 -> **꾸준한 상황을 묻는 질문 이어가기**
+
+### 지속적인 Why
+
+> 예:
+**> 표면적인 문제:**
+> 
+> <img width="497" height="165" alt="image" src="https://github.com/user-attachments/assets/bf85db99-8f11-4e03-837d-fc6be21aaf6d" />
+>
+> **지속적인 Why:**
+> <img width="497" height="165" alt="Screenshot 2026-12-10 at 14 10 32" src="https://github.com/user-attachments/assets/f04da212-c8ea-43e4-828b-accc4cb8ad52" />
+>
+> **문제 정의:**
+> 생활용품을 싸게 사려던 사용자가 결제 단계에서야 쿠폰이 안 되는 걸 알게 돼요.
+
+
+> **TLDR:**
+>
+> <img width="497" height="165" alt="image" src="https://github.com/user-attachments/assets/6bcf6d8f-dd0e-458a-9d21-c02e99219045" />
+
+### 5 Whys
+: 표면적인 문제에서 **근본 원인**을 찾기까지의 방법
+<img width="479" height="186" alt="Screenshot 2026-12-10 at 14 13 28" src="https://github.com/user-attachments/assets/1940ca52-18d4-436a-a51c-69673a716fa3" />
+
+> **주의:** 원인은 추측 X (**근거를 기반으로**만 Why 답변 구성)
+
+> 예:
+>
+> <img width="652" height="231" alt="Screenshot 2026-12-10 at 14 14 43" src="https://github.com/user-attachments/assets/816c7624-1aa0-48c2-98eb-6a91cdeb2e49" />
+>
+> <img width="491" height="163" alt="image" src="https://github.com/user-attachments/assets/c557f5c5-8f52-4f3c-ad84-0b6849bd2ddc" />
+
+### 표면적인 문제
+: 사용자가 남기는 대부분의 **근거 없는** 불편 문제
+> 예: UI가 불편해요
+> 예: 글씨가 잘 안 보여요
+> 예: 버튼이 작아서 누르기 힘들어요
+
+## 문제정의 재료 (문제정의를 위해 필요한 요소들)
+- User Persona (누가 겪는지 가상인물을 세그먼트에서 생성)
+- User Journey Map (언제 Persona(고른 사용자 세그먼트)가 가장 속상한지)
+- 이탈 지점 메모 (어디서, 왜 Persona(고른 사용자 세그먼트)가 멈췄는지)
+==> 이탈지점을 통한 표면 문제 -> 5 Whys -> 근본 문제 (문제정의 1문장 + 근거(Participant번호))
+
+## 문제정의 한 문장
+### Why 한 문장?
+: 단어가 아닌 온전한 한 문장이 있어야 팀이 (이해하기 쉬운) **같은 문제**를 보고 **같은 방향**으로 갈 수 있음
+
+1. **수렴**: 넓게 모은 정보(근거)에서 가치 있는 문제 하나 고르기(같은 문제)
+2. **나침반**: 해결 방향을 정하는 기준(같은 방향으로)
+3. **동기화**: 팀원마다 다른 해석을 한 문장으로 맞추기(따라서 같은 문제, 같은 방향 문제로 통일)
+
+### 1문장 문제정의에 꼭 들어가야 하는 요소들
+1. **주요 사용자**: 집중해야 할 핵심 대상
+2. **목적**: 앱에서 끝내고 싶은 일
+3. **문제**: 목적을 막는 결정적인 원인
+4. **근거**: 문제를 보여 주는 사실
+
+```
+[주요 사용자]는 [목적]을 이루고 싶지만 [문제]때문에 [부정적인 결과]를 겪는다. +[근거]
+```
+> 예:
+> ```
+> 할인 혜택을 중요하게 생각하는 합리적 소비자는 결제 단계에서 쿠폰을 적용해 할인받고 싶지만, 결제 금액과 쿠폰 영역이 화면에서 떨어져 있어서 결국 혜택을 놓친 채 결제하고 서비스에 불만을 느낀다
+> ```
+> 근거 1: 결제 페이지 정보가 주소 → 쿠폰 → 주문 내용 → 결제 금액 순서라,
+금액을 볼 때는 쿠폰 영역을 이미 지나친 상태
+> 근거 2: 앱 리뷰 중 “쿠폰을 찾지 못해 결제를 못 했다”는 불만이 40% *
+
+> **주의:** 해결책을 먼저 제시하면 안됨!!! (상황 먼저 보고 -> 자연스럽게 연관된 해결책을 제시하기)
+
+### 문제 정의 템플릿
+<img width="666" height="321" alt="Screenshot 2026-12-10 at 15 31 19" src="https://github.com/user-attachments/assets/886b5084-89f5-4d5d-b6c0-4fb612d50d78" />
+
 # 12/9/2026
 ## 1. 페르소나(Persona) 만들기
 더블 다이아몬드에서 Define(정의) 단계
