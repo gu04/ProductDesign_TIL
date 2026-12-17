@@ -38,20 +38,24 @@
 - Hypothesis
 
 > 예:
+> 
 > <img width="568" height="341" alt="image" src="https://github.com/user-attachments/assets/7b0038c3-880b-4bb1-96aa-a1168b1b4c08" />
 
 ### 3) 프로토타입 제작
 As-is vs. To-be (To-be를 디자인)
 
 > 예:
+> 
 > <img width="568" height="350" alt="Screenshot 2026-12-17 at 15 35 09" src="https://github.com/user-attachments/assets/2f15ed12-c0de-4ef0-a051-a6d3f464c51b" />
 
 ### 4) To-be 평가
 : As-is vs. To-be 성과를 비교해 어떤 쪽을 적용할지 결정
 
 > 예:
+> 
 > <img width="556" height="265" alt="Screenshot 2026-12-17 at 15 36 22" src="https://github.com/user-attachments/assets/5eed2ee2-ca2e-4ed3-b0e3-d70448feca59" />
 > <img width="556" height="265" alt="image" src="https://github.com/user-attachments/assets/81b39b2c-6e1e-48f7-a527-b9128b48d4bc" />
+>
 > => To-be adopt rather than As-is (superior in most criteria (if not all))
 
 ### 5) 검증 & 회고
@@ -59,6 +63,7 @@ As-is vs. To-be (To-be를 디자인)
 
 > 예: KPI=기존 평가 작성을 끝낸 비율(As-is criteria)에서 50% 높이기
 > -> 개선 후 대부분 이 목표를 넘는 수치 기록
+> 
 > <img width="562" height="237" alt="Screenshot 2026-12-17 at 15 40 48" src="https://github.com/user-attachments/assets/fee94ecf-e2d0-4127-82b5-fe5889f776c1" />
 
 ## 시나리오 예시 (하나의 시나리오를 위한 UT 계획 -> UT 진행까지 UT 과정/플로우 (e.g., Maze, 대면))
