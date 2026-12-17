@@ -1,5 +1,256 @@
 # Week 8
 
+# 12/17/2026
+## 1. 사용성 테스트(UT) 준비 절차
+### 1) 사용성테스트 사전 준비
+필요한 것 (사전 키트)
+<img width="701" height="522" alt="Screenshot 2026-12-17 at 15 24 49" src="https://github.com/user-attachments/assets/01c70518-afcf-4d5e-948b-a868410dc101" />
+
+### 2) 사용성테스트 자료 제작
+필요한 자료
+- 테스트 동의서 (개인정보 수집 및 이용 동의서, 보안 서약서) {Maze에서는 **Legal Screen** 사용 가능}
+- 사용성 테스트 시나리오 (테스트 안내, 사전 인터뷰, 배경 안내, 태스크, 사후 인터뷰, 마무리)
+- 정리용 사용성 테스트지 (시나리오, 플로우, 소요시간, 오류횟수, 행동 특징 등)
+- 마무리 인터뷰/설문조사
+- 피그마 프로토타입
+- Maze 등 테스트 툴 사용해 제작
+
+### 3) 사용성테스트 전 프로세스
+<img width="619" height="166" alt="Screenshot 2026-12-17 at 15 29 23" src="https://github.com/user-attachments/assets/ae85a929-8229-4912-bfd1-2f58e3df4106" />
+
+> **TIP:** UT 전, 동일한 환경에서 진행하는 사전 테스트(=파일럿 테스트)를 마친 후 시작하는 것을 추천
+
+### 4) 사용성테스트 실행과정
+<img width="619" height="166" alt="image" src="https://github.com/user-attachments/assets/bad69ca2-50da-42b7-940a-f9373a977424" />
+
+> **주의:** 실시간 진행 시, 참가자가 질문을 할 때는 최대한 답변 X
+
+> **TIP:** 사후 인터뷰는 태스크 종료 직후하는 것이 베스트!!!
+
+## UT 결과 분석 후 개선하기
+### 1) 관찰 내용 정리
+> 예:
+> <img width="619" height="291" alt="Screenshot 2026-12-17 at 15 31 09" src="https://github.com/user-attachments/assets/b01f60cb-d16e-437d-a8ee-cde9c10c1b5d" />
+
+### 2) 결과 분석
+- Pain Point
+- Insight
+- Hypothesis
+
+> 예:
+> <img width="568" height="341" alt="image" src="https://github.com/user-attachments/assets/7b0038c3-880b-4bb1-96aa-a1168b1b4c08" />
+
+### 3) 프로토타입 제작
+As-is vs. To-be (To-be를 디자인)
+
+> 예:
+> <img width="568" height="350" alt="Screenshot 2026-12-17 at 15 35 09" src="https://github.com/user-attachments/assets/2f15ed12-c0de-4ef0-a051-a6d3f464c51b" />
+
+### 4) To-be 평가
+: As-is vs. To-be 성과를 비교해 어떤 쪽을 적용할지 결정
+
+> 예:
+> <img width="556" height="265" alt="Screenshot 2026-12-17 at 15 36 22" src="https://github.com/user-attachments/assets/5eed2ee2-ca2e-4ed3-b0e3-d70448feca59" />
+> <img width="556" height="265" alt="image" src="https://github.com/user-attachments/assets/81b39b2c-6e1e-48f7-a527-b9128b48d4bc" />
+> => To-be adopt rather than As-is (superior in most criteria (if not all))
+
+### 5) 검증 & 회고
+: 실제 서비스에 빌드 후 KPI 추적하기
+
+> 예: KPI=기존 평가 작성을 끝낸 비율(As-is criteria)에서 50% 높이기
+> -> 개선 후 대부분 이 목표를 넘는 수치 기록
+> <img width="562" height="237" alt="Screenshot 2026-12-17 at 15 40 48" src="https://github.com/user-attachments/assets/fee94ecf-e2d0-4127-82b5-fe5889f776c1" />
+
+## 시나리오 예시 (하나의 시나리오를 위한 UT 계획 -> UT 진행까지 UT 과정/플로우 (e.g., Maze, 대면))
+1) 사용성 테스트 안내
+2) 사전 인터뷰
+3) 가상배경 안내
+4) 태스크 A (혹은 더 많은 태스크 추가로 5,6,7... 만들어 각각 Prototype 연결)
+5) 마무리
+
+<img width="626" height="393" alt="Screenshot 2026-12-17 at 15 42 08" src="https://github.com/user-attachments/assets/1ac70efe-7bec-407b-a056-7c5a0fd25e10" />
+
+## Additional Resources
+- [Toss (UT 개선 사례)](Toss (UT 개선 사례)
+- 유저/사용자 테스트 vs. UT/사용성 테스트
+- Maze 사용법
+- 사용성 평가 책 추천: "사용성 평가, 이렇게 하라!"
+
+# 12/16/2026
+## 1. UT(사용성 테스트)
+
+## 실무 프로세스
+1. 비즈니스 목표 세우기
+2. 프로덕트 팀 폭표 세우기 (비즈니스 목표를 위해 프로덕트 팀이 목표로 두어야할 것 설정)
+3. 목표설정 배경 (지표)
+4. 가설 수립 (As-is(전) & To-be(후))
+5. 검증 전략 (UT / 인터뷰 / A/B테스트 등)
+6. KPI (성과지표)
+7. 아이데이션 (경쟁사 등 레퍼런스 및 사례 찾기)
+8. 프로토타입 제작
+9. 검증 및 회고 (As-is vs. To-be 차이가 있었는지)
+
+### 자주 쓰는 검증 방법
+- 배포 전
+  : 프로토타입으로 검증 (개발 없이 시안 & 소수 참여자 참여; 2-3일 안에 할 수 있음)
+  <img width="342" height="152" alt="image" src="https://github.com/user-attachments/assets/b23f044b-5f1f-4ed3-bc78-ad1bf156a380" />
+- 배포 후
+  : 실제 서비스에서 검증 (개발, 배포가 필수; 충분한 사용자 참여; 최소 1-4주 걸림)
+  <img width="342" height="190" alt="image" src="https://github.com/user-attachments/assets/9102b918-a9ab-4bd0-aeca-0f1540b4393b" />
+
+## 사용성 테스트
+### 목적
+- 서비스의 문제점과 **개선점을 파악**하고 싶을 때
+- 개선한 프로토타입의 **사용성을 검증**하고 싶을 때
+- 사용자가 서비스를 어떻게 사용하는지 **행동을 이해**하고 싶을 때
+
+### 측정 항목
+- **효율성 (Efficiency)**: 사용자가 학습했을 때 빠르게 수행할 수 있는가
+- **학습 용이성 (Learnability)**: 사용자가 처음 접했을 때 쉽게 배울 수 있는가
+- **기억 가능성 (Satisfaction)**: 사용자가 일정 기간 사용하지 않고, 재수행 시 능숙하게 할 수 있는가
+- **에러 (Error)**: 사용자가 얼마나 많은 오류를 범하고 쉽게 극복할 수 있는가
+- **만족 (Satisfaction)**: 사용자가 사용하면서 만족스러움을 제공하는가
+
+### 유형
+- 탐색형 (문제 파악)
+- 평가형 (솔루션/개선점 검증)
+- 비교형 (비교 분석)
+
+## 사용성 테스트 절차
+1) 테스트 목적 설정
+   - 형태적 평가 (Formative): 문제를 파악/개선하는 목적 ; **개발 이전/중** 단계에 적합함
+     <img width="198" height="111" alt="Screenshot 2026-12-16 at 10 44 01" src="https://github.com/user-attachments/assets/06cfa31f-1290-4832-a2f1-dcc66ff39181" />
+   - 종합적 평가 (Summative): 목표 달성 여부를 평가하는 목적 ; **출시 직전/비교** 평가에 적합함
+     <img width="235" height="111" alt="image" src="https://github.com/user-attachments/assets/b4f65b25-38b3-4b14-acd8-172543e0d7a0" />
+2) 태스크 목표 설정
+   1. 새로운 기능 평가?
+   2. 기존 UX 개선?
+3) 사용자 목표 설정
+   1. 반복사용: 매일 특정 기능을 사용하는 경우
+   2. 일회성 사용: 단 한 번만 사용하는 경우
+   3. 유희/오락성: 즐거운 경험이 중효한 경우
+   4. 효율성 중시: 빠르게 처리해야 할 경우
+   5. 작업완료: 태스크를 완료해야 하는 경우
+   6. 디자인 비간섭성: 디자인에 대해 신경쓰지 않을 경우
+
+## 사용성 테스트 진행 방식
+- 대면 녹화
+  : 진행자 관찰 기반
+  + 비언어적 반응 관찰 가능(e.g., 표정)
+  + 팔로업 질문 가능
+  - 운영 리소스(시간, 장소, 장비 등)가 많이 듦
+  - 사용자가 관찰자 앞에서 긴장해 자연스럽지 못한 행동을 할 수 있음
+- 비대면 녹화
+  : Zoom, Maze, Lookback 등 활용하면서 사용자 답변 remote 확인
+  + 사용자의 자연스러운 환 속 행동을 기록할 수 있음
+  – 비언어적 신호의 실시간 관찰 어려움
+  - 사용자의 혼란/질문이 있을 때 즉각 대응이 어려울 수 있음
+
+## 정성적 vs. 정량적 UT
+<img width="707" height="320" alt="image" src="https://github.com/user-attachments/assets/2c432ae0-3b8d-4335-9f9f-f8d6c97ddc58" />
+
+> 예 (정량적 UT):
+>
+> <img width="582" height="309" alt="image" src="https://github.com/user-attachments/assets/8d00849c-64f5-4b8f-84bc-eac0be511b58" />
+
+### 태스크 사용 방법
+<img width="585" height="264" alt="Screenshot 2026-12-16 at 10 53 53" src="https://github.com/user-attachments/assets/b10e99b0-3a33-4c31-bbb7-5da77e6ffd4c" />
+
+> 예 (보물찾기 태스크 설정):
+>
+> <img width="384" height="69" alt="image" src="https://github.com/user-attachments/assets/bfd92934-79d1-48ff-b1d2-fbf1cd9430a6" />
+
+> 예 (반대로 보물찾기):
+>
+> <img width="384" height="156" alt="image" src="https://github.com/user-attachments/assets/e266ca05-5355-4349-a249-4eb7125eef55" />
+
+> 예 (자기 생성적 태스크) - 정확한 목표는 없으나, 사용자가 행동하는 것 관찰:
+>
+> ><img width="384" height="156" alt="image" src="https://github.com/user-attachments/assets/e826858d-33b9-4756-85c0-81372258b52c" />
+
+> 예 (실제 투자 태스크) - 실제 상황처럼 환경 구축:
+>
+> <img width="384" height="156" alt="image" src="https://github.com/user-attachments/assets/68cf790e-1c50-4482-bbe4-1b68d3d4b0a1" />
+
+> 예 (문제 해결) - 실제 문제상황 직접 겪는 미션:
+
+> <img width="384" height="156" alt="image" src="https://github.com/user-attachments/assets/eff371fe-93b4-4490-bcf4-c0b89bd76bcf" />
+
+### 태스크 사용방법 별 포지셔닝 맵
+
+<img width="553" height="291" alt="image" src="https://github.com/user-attachments/assets/74a17235-5995-4772-b3f7-d5cb3ad482f6" />
+
+### 시기에 따른 정성/정량적 UT 사용
+- AS-IS 진단: 정량/정성 UT
+- 리디자인: 정성 UT
+- 디자인 평가: 정량/정성 UT
+
+> **TIP:** _AS-IS vs. 디자인 평가_ 정량/정성 UT끼리 비교
+
+## 2. 사용성 테스트 측정 방법
+### 성능 지표
+: 수치로 보는 사용자 경험. 특히 사용자가 사용 방법에 대한 선택권이 많지 않은 제품/앱에서 중요함.
+<img width="454" height="198" alt="image" src="https://github.com/user-attachments/assets/ecb6e61e-e0ab-4afb-bbc5-c786e56d0cc4" />
+
+### 만족감/자기보고 지표
+: 사용자의 감정/인식 파악 방법. 주로 5단계인 Likert Scale / 7단계 의미미분법 척도 등으로 수치화 후 평가
+<img width="446" height="166" alt="Screenshot 2026-12-16 at 11 15 31" src="https://github.com/user-attachments/assets/9c978c00-bb6a-42e3-b255-573f985622af" />
+
+### NPS vs. SUS
+- NPS(Net Promoter Score): 순고객추천지수
+- SUS(System Usability Scale): 자기보고 지표&결합 및 비교 지표
+
+<img width="446" height="223" alt="Screenshot 2026-12-16 at 11 16 51" src="https://github.com/user-attachments/assets/2477ca16-e6d8-428f-92c0-3459732cab37" />
+
+## 시나리오 별 UX 매트릭
+### 거래 완료
+: 사용자가 구매, 등록, 설정 등 핵심 태스크를 성공적으로 완료하는 과정을 측정
+<img width="446" height="192" alt="image" src="https://github.com/user-attachments/assets/54fea476-38a3-4a45-bc44-64dff1cd15e4" />
+
+### 프로덕트 비교
+: 경쟁사와 어떻게 다른지 / 이전 버전 대비 어떻게 달라졌는지 비교. 비교를 통해 제품의 강점, 약점, 이전보다 개선되었는지 파악 가능
+<img width="446" height="212" alt="image" src="https://github.com/user-attachments/assets/14683c07-3445-440f-bfc6-84a14b417da0" />
+
+### 제품 사용빈도 평가
+: 프로덕트가 사용하기 쉽고, 효율성이 높은지 평가
+<img width="446" height="154" alt="Screenshot 2026-12-16 at 13 27 44" src="https://github.com/user-attachments/assets/da78461c-6b3d-421f-b141-99bd0b5670b1" />
+
+### 네비게이션/정보 구조(IA) 평가
+: 사용자가 원하는 것을 쉽고 빠르게 찾을 수 있고, 사용자가 어느 지점에 있는지, 사용 가능 옵션이 무엇인지 평가
+<img width="446" height="115" alt="Screenshot 2026-12-16 at 13 29 08" src="https://github.com/user-attachments/assets/d4660bba-4921-408e-9b40-9aa31f38f8b8" />
+
+### 인지도 향상
+: 시각적 디자인, 레이블링, 배치 등이 눈에 띄지 않거나 사용되지 않는 기능에 대한 인식을 평가
+<img width="446" height="187" alt="image" src="https://github.com/user-attachments/assets/b2f0a1ff-4a0d-4c70-b87f-036e3725c8ce" />
+
+> **주의:** 해당 요소를 알아차리는지는 단독으로 평가 X (기억력 측정 / 히트맵을 보조로) -> 왜냐면 행동/말이 다를 수 있기 떄문에
+
+### 문제 발견
+: 문제를 발견하는 평가 (참가자가 아닌 내부에서 테스트를 진행할 수 있음)
+<img width="446" height="64" alt="Screenshot 2026-12-16 at 13 31 23" src="https://github.com/user-attachments/assets/8ca2e572-7ae3-48cd-98e6-6c366211cd02" />
+
+> **주의:** 이 때, 환경은 기기 종류, 위치, 나이 등
+> (절대적인 평가는 이뤄지기 어렵기 때문에 (거의 불가능) 환경까지 기록하는 것이 중요!
+
+### 핵심 기능의 사용성 극대화
+: 핵심 기능의 사용성을 올리기 위해 진행 (성과를 사용자 목표와 비교해 측정하는 것이 중요. 목표 달성을 하지 못한 경우엔 재설계가 필요.)
+<img width="446" height="98" alt="image" src="https://github.com/user-attachments/assets/2b6bbeef-41ef-49ee-a47b-447233237574" />
+
+### 전반적인 사용자의 긍정적인 경험
+: 프로덕트가 사용자에게 어떤 경험을 주는지 평가
+<img width="446" height="170" alt="image" src="https://github.com/user-attachments/assets/f4fab9ee-4168-4448-8efe-01850987d169" />
+
+### 미묘한 변화의 영향 평가
+: 프로덕트 중 변경된 한 요소(배치, 시각적 대비 등 시각적 디자인/UX 라이팅 등 비시각적 요소)에 대한 평가; 주로 A/B Testing을 통해 해결
+<img width="446" height="96" alt="image" src="https://github.com/user-attachments/assets/987f27b3-1515-4dd2-86fe-2130426110c3" />
+
+### 대체 시안 비교
+: 둘 이상의 시안을 비교하는 것 (주로 개발 전 초기 단계에 수행)
+<img width="446" height="106" alt="Screenshot 2026-12-16 at 13 36 52" src="https://github.com/user-attachments/assets/a3bd82d9-a83f-462c-ab18-2c57914e9604" />
+
+## 시나리오 별 UX 요약
+<img width="1692" height="574" alt="image" src="https://github.com/user-attachments/assets/ea6fdf30-27dd-4669-9dc6-5a680a6455d5" />
+
 # 12/15/2026
 ## 1. 검증 활용/사례
 ## 방법 고르는 기준
