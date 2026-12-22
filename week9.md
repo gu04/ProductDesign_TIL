@@ -1,5 +1,100 @@
 # Week 9
 
+# 12/22/2026
+## 1. API & JSON
+## API (Application Programming Interface)
+: 화면과 서버가 데이터(JSON)를 주고받을 수 있게 돕는 툴 (e.g., 날씨앱, 지도앱 등)
+### 플로우
+화면(프론트엔드) -> 요청 -> 서버(백엔드) -> 데이터베이스 -> 응답(JSON)
+
+## REST API
+: 주소(URL)와 동작(GET/POST)으로 데이터를 요청하는 방식
+
+- GET (가져오기)
+- POST (새로 만들기/create)
+- PATCH (고치기)
+- DELETE (지우기)
+
+<img width="454" height="266" alt="Screenshot 2026-12-22 at 10 15 35" src="https://github.com/user-attachments/assets/a7a8bc7c-1070-47c3-b80d-4d238166fe77" />
+
+> **TIP:** 화면에 목록을 띄울 때: GET || 버튼을 눌러 저장할 때: POST
+
+### API 실무 사례
+#### 앱 서비스 속 API
+로그인, 위치, 결제 등 처음부터 만들기 보단 잘 만들어 둔 repo의 API를 갖다 붙임
+
+> 예:
+> 로그인 API (카카오, 네이버, 구글)
+> 
+> 위치 API (카카오맵, 구글맵, 네이버맵)
+> 
+> 검색 API (네이버 블로그 검색)
+>
+> 결제 API (토스페이먼츠, 카카오페이)
+
+#### 오픈 API (most common)
+: 공개적으로, 누구나 쓸 수 있게 만들어둔 API
+
+> 예:
+>
+> 소셜 로그인 (카카오, 네이버, 구글 easy login)
+>
+> 위치 (카카오맵, 네이버맵, 구글맵)
+>
+> 결제 (토스페이먼츠, 카카오페이, 네이버페이)
+>
+> 날씨 (기상청(공공데이터포털))
+>
+> 사업자 확인 (공공데이터포털)
+>
+> AI (OpenAI, Anthropic(Claude)
+
+#### 오픈 API vs. 내부 API
+- Open API: 누구나 회사 외부에서도 (신청해서) 쓸 수 있는 API (available API key)
+- 내부 API: 사내 개발자들만 쓸 수 있는 API (unavailable API key outside the org.)
+
+> **TLDR:** 내부 API는 특정 기업들/본인 회사에만 personalised로, 특정 사람들만 쓸 수 있는 limited API key
+
+### API 키
+: API를 쓸 때 내 이름으로 접속할 수 있게끔 할 수 있는 것. (내 이름이 적힌 출입증)
+
+- `.env` 파일로 넣음 (코드와 따로 둠)
+- **테스트 키**: (**연습용**) 돈이 나가지 X
+- **라이브 키**: (**실제** 서비스) 실제로 결제돼서 돈이 나감
+
+> **주의:** 공개된 곳(GitHub)에 올리지 않기! 내 API키는 Open API더라도 **유출되지 않게끔** 주의하기 (유출됐다면 해당 API org의 개발자센터/사이트에서 새로 발급받을 수 있음)
+
+## JSON
+: 데이터를 "이름": "값" 쌍으로 적는 형식
+
+- 이름(key)
+- 값(value)
+- 객체(안에 "key": "value" pairs)
+- 배열(index 똑같이 0부터)
+
+## UI 매핑
+: 화면의 각 요소에 어떤 데이터가 들어가는지 짝지어 적는 일
+
+- 화면 요소
+- JSON 키
+- 데이터 형식
+- 표시 방법 (디자인 작업 때 고려사항도 추가할 수 있음)
+
+> 예:
+>
+> <img width="1367" height="445" alt="image" src="https://github.com/user-attachments/assets/9db93e02-fa19-46d4-bda1-d4fa3f1e0066" />
+
+> **TIP:** 화면에 필요한데 응답에 없는 데이터//상태 디자인(로딩/빈값/오류화면)은 개발자와 상의
+
+## 응답 & 화면 상태
+### 상태 코드
+- 응답 전: 아직 기다리는 중 (로딩 표시, 버튼 2번 누르지 않게 막기)
+- 200: 성공 (받은 데이터를 보여주기)
+- 404: 찾을 수 없음 ("찾을 수 없어요" 안내 + 돌아갈 길)
+- 500: 서버 오류 ("잠시 후 다시" 안내 + 다시 시도 버튼)
+
+<img width="1367" height="380" alt="image" src="https://github.com/user-attachments/assets/29e5b865-292a-402a-997d-ee35dbc85008" />
+
 # 12/21/2026
 ## 복습: AI 기반 리서치 & 문제정의
 ## 1. 리서치 준비하기
