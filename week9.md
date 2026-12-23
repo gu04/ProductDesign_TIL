@@ -1,5 +1,89 @@
 # Week 9
 
+# 12/23/2026
+## 1. 터미널
+: 명령어로 컴퓨터를 다루는 창 (CLI)
+- CLI (Command Line Interface): 글로 명령하는 방식 (터미널은 CLI를 쓰게 해 주는 프로그램)
+- GUI (Graphic User Interface): 그림을 보고 클릭하도록 하기 (Finder에서 폴더를 열고 끌어서 옮기기)
+- IDE (Integrated Development Environment): VSCode, Cursor 등에서 파일을 보면서 내장 터미널로 명령하는 것
+
+### 경로 (절대 vs. 상대)
+- 절대 경로
+  - 맨 위/처음 (/)부터 끝까지
+    > 예: /Users/jiyu/Desktop/pd_til.md
+  - 어디서 실행해도 같은 곳을 가리킬 때
+- 상대 경로
+  - 지금 있는 폴더부터
+    > 예: ./hello.md (지금 있는 폴더/곳 (./))
+    > 예: ../old (지금보다 한 칸 위 폴더/곳 (../))
+  - 가까운 폴더로 빠르게 움직일 때
+
+## 필수 명령어
+<img width="503" height="195" alt="Screenshot 2026-12-23 at 10 14 29" src="https://github.com/user-attachments/assets/01e03e44-f166-4957-9ea0-6ff281c1715b" />
+
+- pwd(print working directory): 지금 있는 위치 보기 (절대 경로)
+- ls(list): 목록 보기. ls -a는 숨김 파일까지 보기
+- cd(change directory): 폴더로 들어가기, 나오기. cd .. 하면 한 칸 위로 나가기.
+- mkdir(make directory): 새 폴더 만들기
+- tocuch(touch): 빈 파일 만들기
+- cat(concatenate): 파일 내용 보기
+- cp(copy): 복사하기
+- mv(move): 옮기기, 이름 바꾸기
+- rm(remove): 지우기. rm -r은 폴더째 지우기
+
+## 2. Claude Code
+: 내 폴더에서 직접 작업하는 AI (다른 채팅 AI와의 차별점)
+### Claude Code 실행 범위
+- 내 기기 파일/폴더 읽기
+- 만들고 고치기
+- 실행하기 (내 허락을 받고 필요한 명령어를 대신 실행)
+
+## Claude Code 사용 장소
+- 터미널
+- IDE
+- 데스크톱 앱 (Claude앱 > Code앱)
+
+### 비교표
+<img width="490" height="203" alt="Screenshot 2026-12-23 at 11 26 04" src="https://github.com/user-attachments/assets/b38e8477-a670-48c1-9ad8-706316d3bdd2" />
+
+> **주의:** Plan Mode를 써야 사용자가 권한을 준/허용한 후 고치는 형식으로 진행할 수 있음 (지금 업데이트 된 버전에서는 바로 실행하는 Auto Mode자 디폴트 값임)
+>
+> <img width="577" height="156" alt="Screenshot 2026-12-23 at 14 18 00" src="https://github.com/user-attachments/assets/e342b624-3357-4ed0-9057-74cdaed01566" />
+
+## Claude Code 명령
+<img width="577" height="194" alt="Screenshot 2026-12-23 at 14 18 26" src="https://github.com/user-attachments/assets/4fde498e-0acc-474d-b934-7d723a76062e" />
+
+## 3. Figma MCP
+## MCP (Model Context Protocol)
+: 어떤 앱이든 같은 방식으로 연결하는 규칙
+
+> **TIP:** 비유
+> 
+> 노트북 - Claude Code: 일을 하는 AI
+>
+> USB-C - MCP: 어떤 앱이든 같은 방식으로 연결하는 규칙
+>
+> 모니터/충전기 - Figma, Notion: AI가 쓰게 될 앱
+
+## Figma MCP로 할 수 있는 일
+- 읽기 (프레임 구조, 변수, 스크린샷 가져오기)
+- 코드로 바꾸기 (프레임을 코드로 바꾸기)
+- 쓰기 (프레임, 컴포넌트, 변수, 오토레이아웃 만들기)
+
+## Figma MCP의 한계 (디자이너로서 할 일)
+- 보이는 것만 읽음 (왜 그렇게 디자인 했는지, 그 구체적인 의도는 디자이너만 알 수 있음)
+- 링크 범위만 (링크를 준 프레임만 볼 수 있음. 다른 화면은 또 따로 알려줘야만 앎)
+- 이미지와 폰트 (새 이미지는 따로 올려야 되고, 내 컴퓨터에만 있는 폰트는 못 씀)
+- 결과는 초안 (원본과 비교하고 다시 요청해서 맞추는 일은 디자이너가 함 (한번에 주고받는 양에도 한도가 있음))
+
+## Figma MCP 주의 사항
+- 복제본 파일로 먼저 테스트
+- 링크로 범위 정하기 (프레임 링크로 limit)
+- 눈으로 확인 (만든 결과를 열어서 이름, 정렬, 간격 등을 직접 확인)
+- 작게 나눠서 확인 (한 번에 다 맡기기 보단 각 element 잘게 쪼개서 하나하나 시키기 (두 가지 디자인 비교 등 좀 더 구체적이게 가능))
+
+> **TIP:** 이 순서대로 따르면 이상할 때 처음부터 다시 가능하니까
+
 # 12/22/2026
 ## 1. API & JSON
 ## API (Application Programming Interface)
