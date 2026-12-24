@@ -1,5 +1,82 @@
 # Week 9
 
+# 12/24/2026
+## 1. IA 설계 & 내비게이션 패턴
+## IA (Information Architecture)
+: 정보를 찾기 쉽게 나누고, 이름 붙이고, 길을 내는 일
+### IA 구성 요소들
+- 분류 (나누기)
+- 레이블 (이름 붙이기)
+- 내비게이션 (길 내기)
+- 검색 (찾기)
+
+> **TIP:** 비유
+> IA: 평면도 (어떤 방이 몇 개, 어디로 연결될지 등)
+>
+> UI: 인테리어 (방 안을 어떻게 꾸밀지)
+
+## 사이트맵
+: 서비스의 모든 화면을 나무처럼 그린 지도(트리 구조, 트리맵)
+
+> 예:
+>
+> <img width="526" height="178" alt="image" src="https://github.com/user-attachments/assets/60a47182-0cd0-4c60-8293-b84760e59f2f" />
+
+## 멘탈 모델
+: 사용자가 머릿속에 가진 '여기쯤 있겠지'라는 이미지 (본능적으로 다음 단계/위치/행동을 생각하는 예측 사항)
+<img width="560" height="238" alt="image" src="https://github.com/user-attachments/assets/032dc101-4324-43da-9fc2-8c75db405db1" />
+
+## 카드 소팅 (방법론 중 1)
+: 사용자가 직접 묶게 해 멘탈 모델을 보는 방법 (n = 15 정도)
+
+> **주의:** 카드 소팅은 방법론일 뿐이라서 꼭 해야/밟아야하는 절차는 X
+
+### 열린 vs. 닫힌 카드 소팅
+<img width="560" height="124" alt="Screenshot 2026-12-24 at 10 28 13" src="https://github.com/user-attachments/assets/cf581500-686b-4bc0-abe7-e9db39f0280f" />
+
+> **TLDR:**
+>
+> 열린 카드 소팅: **제약 X** (사용자가 라벨, 이름, 절차, 메뉴 등 다 정함)
+>
+> 닫힌 카드 소팅: **정해진 묶음 / 제약 O** 사용자는 정해진 라벨/그룹에 카드를 넣기만 함
+
+<img width="561" height="112" alt="Screenshot 2026-12-24 at 10 31 56" src="https://github.com/user-attachments/assets/77cc6460-21fd-4c65-8fec-0f500be42e05" />
+
+## AI 카드 소팅 초안 만들기
+```
+너는 쇼핑앱 IA를 설계하는 UX 디자이너야.
+아래 기능 20개를 사용자가 찾기 쉽게 4~6개 묶음으로 나눠 줘.
+묶음마다 이름을 붙이고, 헷갈릴 만한 기능은 따로 표시해 줘.
+사용자는 20~30대, 할인을 꼼꼼히 챙기는 사람이야.
+
+기능: 쿠폰함, 주문 내역, 찜, 최근 본 상품, 리뷰 쓰기, 배송 조회, ...
+```
+
+> **주의:** 순서가 중요함
+>
+> 1) 실제 팀원끼리 소팅하게끔 하고 (AI를 보기 전 직접 소팅해보기/묶어보기)
+>
+> 2) AI 초안 (묶음과 헷갈리는 기능 표시)
+>
+> 3) 비교 (AI와 팀원끼리 묶은 것 중 다르게 묶인 기능이 있는지, 그게 무엇인지 확인)
+
+## 내비게이션 패턴
+### 4가지 내비게이션 패턴
+- Hub & Spoke (허브에서 하나 고르고 돌아오기)
+- Nested (큰 묶음에서 작은 묶음)
+- Tabbed (아래 탭으로 영역을 오가는)
+- Bento (여러 정보를 카드로 한 화면에 조합)
+<img width="625" height="296" alt="Screenshot 2026-12-24 at 13 16 51" src="https://github.com/user-attachments/assets/e70b23b4-c106-4cae-9eda-b2310403f46b" />
+
+### 패턴 고르는 기준
+<img width="625" height="168" alt="image" src="https://github.com/user-attachments/assets/c30d2751-1d6e-48c7-a142-b454b041e272" />
+
+> **TIP:** 패턴을 고르는 기준/이유는 사용자가 하려는 일로 정함 (그 일을 더 수월히 하게끔 디자인하기 위해)
+>
+> <img width="625" height="84" alt="Screenshot 2026-12-24 at 13 18 04" src="https://github.com/user-attachments/assets/76f2afe9-7f6d-47c2-b59b-66c89ce05915" />
+>
+> 예: Tabbed - 결제 전에 쿠폰을 확인하려고 서로 다른 두 화면을 자주 오갈 때 (3~5개가 최적)
+
 # 12/23/2026
 ## 1. 터미널
 : 명령어로 컴퓨터를 다루는 창 (CLI)
