@@ -24,6 +24,7 @@
 
 ## 멘탈 모델
 : 사용자가 머릿속에 가진 '여기쯤 있겠지'라는 이미지 (본능적으로 다음 단계/위치/행동을 생각하는 예측 사항)
+
 <img width="560" height="238" alt="image" src="https://github.com/user-attachments/assets/032dc101-4324-43da-9fc2-8c75db405db1" />
 
 ## 카드 소팅 (방법론 중 1)
